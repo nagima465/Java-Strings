@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
-public class mk6{
+public class mk6
+{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
